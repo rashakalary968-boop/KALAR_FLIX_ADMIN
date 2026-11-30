@@ -1,0 +1,6 @@
+{
+  "name": "Kalar Flix Admin",
+  "description": "سیستەمی پێشکەوتووی بەڕێوەبردنی پلاتفۆرمی KALAR FLIX بە کوردیی سۆرانی - دروستکەر: DEADCODER",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
